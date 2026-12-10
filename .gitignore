@@ -1,0 +1,20 @@
+# Local Terraform working directory & downloaded provider binaries
+**/.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform crash logs & sensitive variable files
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Prevent accidentally committing GCP service account key files
+*-key.json
+*credentials*.json
