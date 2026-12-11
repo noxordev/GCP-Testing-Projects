@@ -17,7 +17,8 @@ override.tf.json
 
 # Prevent accidentally committing GCP service account key files
 *-key.json
-*credentials*.jon
+*credentials*.json
 
 #Virtual environment
-*/.venv
+**/.venv/
+__pycache__/
