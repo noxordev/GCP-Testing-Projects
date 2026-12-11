@@ -1,9 +1,11 @@
 # Local Terraform working directory & downloaded provider binaries
 **/.terraform/
 
-# Terraform state files
+# Terraform state, lock info, and plan files
 *.tfstate
 *.tfstate.*
+.terraform.tfstate.lock.info
+*.tfplan
 
 # Terraform crash logs & sensitive variable files
 crash.log
@@ -19,6 +21,17 @@ override.tf.json
 *-key.json
 *credentials*.json
 
-#Virtual environment
+# Python & virtual environments
 **/.venv/
 __pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local Antigravity agent rules (personal notes)
+.agents/
+
+*.py[cod]
+.pytest_cache/
+
+# Local agent rules (personal notes)
+.agents/
